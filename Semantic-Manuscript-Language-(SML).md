@@ -1,4 +1,4 @@
- SML is a minimalistic plain text descriptive markup language designed to:
+This repository is the documentation library for the Semantic Manuscript Language (SML). SML is a minimalistic plain text descriptive markup language designed to:
 
 - be human readable
 - enable continuous integration of documentation
