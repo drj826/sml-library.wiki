@@ -18,4 +18,4 @@ The concept of a “semantic manuscript” aligns well with my purpose to enable
 
 SML enables you to represent full-length, full-featured, high-quality books, reports, and articles in minimally formatted text files. Its simple mark-up rules ensure the plain text manuscript is easy to read, but still contains everything necessary to turn the text into a professionally typeset hardcopy or web content.
 
-SML is free (licensed under the General Public License (GPL)). I've implemented a free codebase in Perl 5 that includes a parser and publisher.
+SML is free (licensed under the General Public License (GPL)). I've implemented a free codebase in Perl 5 that includes a parser, reasoner and publisher.
